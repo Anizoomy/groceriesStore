@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1a70f990-cf0c-4b2c-9d53-75e231555914",
+    "storeName": "Anizoomy's Food",
+    "good": "Palm Oil",
+    "unitPrice": "1200.00",
+    "quantity": "5",
+    "isAvailable": true,
+    "totalPrice": 6000
+  },
+  {
+    "id": "14e95ab0-331d-4e81-86dd-22097fd8201a",
+    "storeName": "Anizoomy's Food",
+    "good": "sea water",
+    "unitPrice": "32000.00",
+    "quantity": "0",
+    "isAvailable": false,
+    "totalPrice": 0
+  }
+]
+   
